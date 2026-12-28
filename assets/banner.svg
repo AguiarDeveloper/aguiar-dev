@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="title desc">
+  <title id="title">Aguiar Developer</title>
+  <desc id="desc">Tecnologia para o mercado de veículos usados. Marketplace, sistema de gestão, sites e agentes de IA.</desc>
+  <rect width="1200" height="320" fill="#1E3A8A"/>
+  <circle cx="1030" cy="150" r="190" fill="#2B4BA0"/>
+  <circle cx="1030" cy="150" r="130" fill="none" stroke="#BFDBFE" stroke-opacity="0.4" stroke-width="2"/>
+  <circle cx="1124" cy="64" r="24" fill="#FACC15"/>
+  <rect x="64" y="54" width="64" height="6" rx="3" fill="#FACC15"/>
+  <text x="64" y="116" fill="#FFFFFF" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="58" font-weight="700">Aguiar Developer</text>
+  <text x="64" y="156" fill="#BFDBFE" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="24">Tecnologia para o mercado de veículos usados</text>
+  <g font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="18" font-weight="600" text-anchor="middle">
+    <rect x="64" y="190" width="160" height="42" rx="21" fill="#2B4BA0"/>
+    <text x="144" y="217" fill="#DBEAFE">Marketplace</text>
+    <rect x="236" y="190" width="112" height="42" rx="21" fill="#2B4BA0"/>
+    <text x="292" y="217" fill="#DBEAFE">Gestão</text>
+    <rect x="360" y="190" width="100" height="42" rx="21" fill="#2B4BA0"/>
+    <text x="410" y="217" fill="#DBEAFE">Sites</text>
+    <rect x="472" y="190" width="168" height="42" rx="21" fill="#FACC15"/>
+    <text x="556" y="217" fill="#0F172A">IA e agentes</text>
+  </g>
+  <text x="64" y="278" fill="#BFDBFE" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="16" font-weight="500">7 países · 3 idiomas · multi-tenant</text>
+  <rect y="314" width="1200" height="6" fill="#172554"/>
+  <rect y="314" width="180" height="6" fill="#FACC15"/>
+</svg>

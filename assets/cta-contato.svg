@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 56" width="280" height="56" role="img" aria-label="Fale com a Aguiar">
+  <rect width="280" height="56" rx="28" fill="#15803D"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 29 c0-7 5-12 13-12 h8 c8 0 13 5 13 12 s-5 12-13 12 h-5 l-8 6 v-6 c-5-2-8-6-8-12 z"/>
+  </g>
+  <text x="72" y="36" fill="#FFFFFF" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="19" font-weight="600">Fale com a Aguiar</text>
+  <path d="M238 28 H254 M248 22 L254 28 L248 34" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
