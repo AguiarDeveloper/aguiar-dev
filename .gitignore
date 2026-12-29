@@ -1,0 +1,48 @@
+# --- Common to every repository ---
+
+# Secrets and local settings: never versioned
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+credentials.json
+secrets/
+.claude/settings.local.json
+.claude/worktrees/
+CLAUDE.local.md
+
+# Working files
+.cache/
+tmp/
+*.log
+*.tmp
+*.bak
+*.orig
+*.rej
+*.swp
+*~
+
+# Operating system and editors
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.iml
+
+# Node
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+playwright-report/
+test-results/
+
+# --- End of the common part ---
